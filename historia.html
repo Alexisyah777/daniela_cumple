@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f0ff">
+  <meta name="description" content="La historia de dos personas que se encontraron.">
+  <title>Nuestra historia jejeje</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="story-page">
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <main class="story-shell">
+    <section class="story-intro">
+      <h1>Nuestra <em>historia.</em></h1>
+      <p>Hola amor aun no puedo creer la cantidad de tiempo que hemos estado juntos tanto como mi amiga y ahora como mi novia.</p>
+      <article class="time-together" aria-labelledby="timeTogetherTitle">
+        <span class="time-kicker">Tiempo conociéndonos</span>
+        <h2 id="timeTogetherTitle"><span id="timeTogetherValue">--</span> <span id="timeTogetherUnit">años</span></h2>
+        <p id="timeTogetherDetail">Desde nuestro primer capítulo.</p>
+        <div class="time-options" role="group" aria-label="Elegir cómo ver el tiempo juntos">
+          <button class="time-option active" type="button" data-mode="years">Años</button>
+          <button class="time-option" type="button" data-mode="months">Meses</button>
+          <button class="time-option" type="button" data-mode="days">Días</button>
+        </div>
+      </article>
+      <span class="scroll-hint">Desliza para recordar ↓</span>
+    </section>
+    <section class="timeline" id="storyTimeline" aria-label="Línea de tiempo de nuestra historia"></section>
+    <section class="story-ending">
+      <button class="envelope-button" id="openFinalLetter" type="button" aria-expanded="false" aria-controls="finalLetter">
+        <span class="envelope">
+          <span class="envelope-flap"></span>
+          <span class="envelope-paper">Para ti</span>
+        </span>
+        <span class="envelope-text">Toca el sobre para leer tu carta</span>
+      </button>
+      <article class="final-letter letter-hidden" id="finalLetter">
+        <span class="letter-kicker">Para ti</span>
+        <h2>Hola corazón como estas</h2>
+        <p>
+          Espero estés feliz el día de tu cumple y que te haya gustado este pequeño detalle. Ya viste que esta vez no recibiste una carta en tu regalo, es que estaba acá jajaja. Pero en esta carta quiero agradecer todo este tiempo que llevamos conociéndonos. Wow, haciendo esto me di cuenta de que es mucho tiempo, jaja. Gracias por aguantarme, perdonarme y estar a mi lado. No sabes lo bonito que es tenerte aquí como mi compañera de vida. Quiero que sigamos viviendo nuevas experiencias juntos y gracias por acompañarme por cada etapa de mi vida, por todas esas salidas. Sin ti no sería quien soy ahora, gracias a ti.
+        </p>
+        <p>
+         Solo quiero que estés junto a mí en cada momento de tu vida. Déjame ser tu pilar, tu apoyo, en donde puedas desahogarte. Sabes que, aparte de tu novio, también soy tu amigo. Siempre que me necesites estaré para ti, en las buenas y en las malas. Eres alguien muy especial, Daniela, y no me cansaré de agradecerte por estar conmigo. Quiero verte en un altar, quiero ver a mis hijos jugar contigo, quiero ir de viaje contigo, quiero todo contigo. Y sigamos adelante juntos.
+
+        </p>
+        <p class="letter-signature">Te amo, corazón de melón.</p>
+      </article>
+      <a class="btn btn-primary" href="index.html">Volver al inicio</a>
+    </section>
+  </main>
+  <script src="js/story-content.js"></script>
+  <script src="js/story.js"></script>
+</body>
+</html>

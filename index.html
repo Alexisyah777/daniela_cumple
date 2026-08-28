@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f0ff">
+  <meta name="description" content="Un rincón especial para celebrar tu cumpleaños.">
+  <title>Feliz cumpleaños, amor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <main class="page">
+    <section class="hero">
+      <div class="copy">
+        <p class="eyebrow">Espero y te guste jsksjs</p>
+        <h1>Feliz cumpleaños,<em>corazón de melon.</em></h1>
+        <p class="subtitle"><span id="typewriter"></span><span class="caret" aria-hidden="true"></span></p>
+        <p class="countdown-title">Tiempo que falta para tu cumple</p>
+        <div class="countdown" id="countdown" aria-label="Cuenta regresiva para el 29 de agosto">
+          <div class="time-box"><strong id="days">--</strong><span>días</span></div>
+          <div class="time-box"><strong id="hours">--</strong><span>horas</span></div>
+          <div class="time-box"><strong id="minutes">--</strong><span>minutos</span></div>
+          <div class="time-box"><strong id="seconds">--</strong><span>segundos</span></div>
+        </div>
+        <p class="countdown-message" id="countdownMessage" aria-live="polite"></p>
+        <div class="actions">
+          <a class="btn btn-primary" id="storyButton" href="historia.html">Ver historia </a>
+          <button class="btn btn-secondary" id="changeMemory" type="button">Cambiar recuerdo </button>
+        </div>
+      </div>
+      <div class="visual" aria-label="Nuestros recuerdos especiales">
+        <div class="photo-stack" id="photoStack">
+          <figure class="photo-card photo-main" data-caption="Mi persona favorita">
+            <img id="mainPhoto" src="assets/dani%20pequena.png" alt="Dani de pequeña con un gorrito de cumpleaños">
+          </figure>
+          <figure class="photo-card photo-left" data-caption="Nosotros">
+            <img src="assets/dani1.jpg" alt="Nosotros con un ramo de flores">
+          </figure>
+          <figure class="photo-card photo-back" data-caption="Una noche bonita">
+            <img src="assets/dani5.jpeg" alt="Un recuerdo de los dos">
+          </figure>
+          <div class="mini-note">Hoy celebramos que nacio una belleza (●'◡'●)</div>
+          <div class="doodle" aria-hidden="true">♡</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <audio id="yaySound" src="assets/fnaf-yay.mp3" preload="auto"></audio>
+  <div class="toast" id="toast" role="status">Un recuerdo diferente</div>
+  <script src="js/main.js"></script>
+</body>
+</html>
